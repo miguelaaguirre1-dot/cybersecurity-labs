@@ -51,3 +51,12 @@ All security testing documented here is intended for authorized lab environments
 - [Shuffle SOAR threat intelligence workflow](01-security-operations/shuffle-soar-enrichment.md)
 - [Ransomware tabletop exercise design](07-security-governance/ransomware-tabletop.md)
 - [Cyber fusion center service-level agreement](07-security-governance/soc-service-level-agreement.md)
+
+## Additional verified coursework
+
+- [Greenbone vulnerability assessment](03-penetration-testing/vulnerability-assessment.md)
+- [Credentialed Nessus scanning](05-systems-administration/credentialed-vulnerability-scanning.md)
+- [Network and SMB enumeration](03-penetration-testing/network-enumeration.md)
+- [Layered access control design](07-security-governance/access-control-design.md)
+- [Secure remote access design](02-networking/remote-access-design.md)
+- [Python numerical analysis and pricing](06-scripting/python-fundamentals.md)
