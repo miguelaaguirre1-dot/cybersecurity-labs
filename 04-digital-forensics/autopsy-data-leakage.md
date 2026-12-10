@@ -2,10 +2,10 @@
 **Course:** CYBR 440 | **Dataset:** NIST CFReDS data leakage case
 
 ## Objective
-Examine a preprocessed Windows forensic image to identify artifacts relevant to suspected insider data leakage.
+I used a preprocessed Windows forensic image to look for evidence relevant to suspected insider data leakage.
 
 ## Approach
-Reviewed browser history, registry artifacts, email communications, operating system accounts, downloaded files, program execution records and USB attachment artifacts in Autopsy.
+In Autopsy, I reviewed browser history, registry artifacts, email communications, operating system accounts, downloaded files, program execution records and USB attachment artifacts.
 
 ## Findings recorded in the submission
 | Artifact category | Observation |
@@ -22,6 +22,6 @@ Reviewed browser history, registry artifacts, email communications, operating sy
 Cloud synchronization, removable media and cleanup utilities provide investigative leads. Their presence alone does not prove that a specific file was exfiltrated. Registry time-zone settings and artifact timestamps must be reconciled before constructing a timeline.
 
 ## Evidence and limitations
-Based on original Module 7 written answers. The image was already processed for the exercise; acquisition and independent image validation were not performed as part of this documented work. Original screenshots have not been reviewed.
+I based this write-up on my original Module 7 answers. The image was already processed for the exercise; acquisition and independent image validation were not performed as part of this documented work. Original screenshots have not been reviewed.
 
 Public dataset reference: https://cfreds-archive.nist.gov/data_leakage_case/data-leakage-case.html
