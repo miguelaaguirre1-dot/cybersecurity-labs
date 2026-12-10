@@ -1,10 +1,10 @@
 # Miguel Aguirre | Technical Portfolio
 
-Marine Corps veteran and Bellevue University graduate — B.S. Computer Network & Cybersecurity.
+I'm a Marine Corps veteran and Bellevue University graduate with a B.S. in Computer Network & Cybersecurity.
 
 **CompTIA Security+ · CompTIA CySA+**
 
-Hands-on academic and independent labs in cybersecurity, networking, systems administration and automation.
+I enjoy troubleshooting computers, networks and systems, and understanding how security problems develop. I use this repository to share what I've worked on during college and in my personal labs, including the problems I've encountered and the results I've documented.
 
 ## Featured projects
 
@@ -35,4 +35,4 @@ Networking: TCP/IP, Wireshark, Nmap, NetFlow. Systems: Windows Server, Active Di
 
 [All 23 project write-ups and category links](PROJECT-INDEX.md)
 
-Projects distinguish academic exercises, independent labs, original evidence and unverified details. All testing is limited to authorized environments. Credentials and proprietary course materials are excluded. PenTest+ training is not a certification.
+I've kept academic exercises separate from independent labs and noted where original evidence is unavailable. My security testing is limited to authorized environments, and I leave credentials and proprietary course materials out of this repository. I've also completed PenTest+ training, but do not hold that certification.
