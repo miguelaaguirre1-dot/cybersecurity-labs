@@ -1,68 +1,38 @@
-# Cybersecurity Labs | Miguel Aguirre
+# Miguel Aguirre | Technical Portfolio
 
-Hands-on cybersecurity labs covering network analysis, scripting, vulnerability assessment, and incident response
+Marine Corps veteran and Bellevue University graduate — B.S. Computer Network & Cybersecurity.
 
-## About me
+**CompTIA Security+ · CompTIA CySA+**
 
-United States Marine Corps veteran and Bellevue University graduate with a B.S. in Computer Network & Cybersecurity. My interests include security operations, incident response, network troubleshooting, systems administration and authorized security testing.
+Hands-on academic and independent labs in cybersecurity, networking, systems administration and automation.
 
-## Certifications and training
+## Featured projects
 
-- CompTIA Security+
-- CompTIA CySA+
-- CompTIA PenTest+ coursework (training, not certification)
-
-## Portfolio
-
-| Area | Technologies and topics |
+| Project | Demonstrated work |
 | --- | --- |
-| [Security operations](01-security-operations/) | Splunk, Graylog, Elastic/Kibana, Sysmon, NXLog, MITRE ATT&CK |
-| [Networking](02-networking/) | Nmap, Zenmap, Wireshark, ICMP analysis |
-| [Penetration testing](03-penetration-testing/) | Vulnerability assessment, WebGoat, HTTP analysis |
-| [Digital forensics](04-digital-forensics/) | FTK, Autopsy, Ghidra, YARA |
-| [Systems administration](05-systems-administration/) | Windows, Linux, Active Directory, RBAC |
-| [Scripting](06-scripting/) | PowerShell, Bash, SQL |
-| [Security governance](07-security-governance/) | NIST CSF, CVSS, Eramba eGRC |
+| [SOC intrusion investigation](01-security-operations/boss-of-the-soc.md) | Splunk investigation of simulated web intrusion |
+| [SOAR automation](01-security-operations/shuffle-soar-enrichment.md) | Four successful workflow nodes across three intelligence services |
+| [Network beacon detection](01-security-operations/network-beacon-detection.md) | Suricata, Zeek and RITA; candidate beacon score of 0.989 |
+| [Active Directory administration](05-systems-administration/active-directory.md) | Screenshot-supported organizational unit creation |
+| [Vulnerability assessment](05-systems-administration/credentialed-vulnerability-scanning.md) | Nessus findings and severity interpretation |
+| [Digital forensics](04-digital-forensics/autopsy-data-leakage.md) | Autopsy analysis of a NIST training dataset |
 
-## Featured lab write-ups
+## Explore by role
 
-- [Boss of the SOC: Web intrusion investigation](01-security-operations/boss-of-the-soc.md) — recovered academic investigation findings.
-- [VirtualBox: Inter-VM connectivity troubleshooting](02-networking/virtualbox-connectivity.md) — failed connectivity tests followed by a successful zero-loss ping.
-- [Wireshark: ICMP traffic analysis](02-networking/wireshark-icmp-analysis.md) — academic exercise summary; original capture pending.
+| Role | Recommended projects |
+| --- | --- |
+| SOC / incident response | [Splunk](01-security-operations/boss-of-the-soc.md), [SOAR](01-security-operations/shuffle-soar-enrichment.md), [Beacon detection](01-security-operations/network-beacon-detection.md) |
+| Networking | [NetFlow](01-security-operations/firewall-netflow-analysis.md), [Wireshark](02-networking/wireshark-icmp-analysis.md), [VM connectivity](02-networking/virtualbox-connectivity.md) |
+| Systems administration / IT support | [Active Directory](05-systems-administration/active-directory.md), [Windows security](05-systems-administration/windows-hardening.md), [Linux](05-systems-administration/linux-command-line.md), [PowerShell](06-scripting/powershell-system-inventory.md) |
+| Penetration testing | [Greenbone](03-penetration-testing/vulnerability-assessment.md), [Enumeration](03-penetration-testing/network-enumeration.md) |
+| GRC | [Tabletop](07-security-governance/ransomware-tabletop.md), [SLA](07-security-governance/soc-service-level-agreement.md), [Access control](07-security-governance/access-control-design.md) |
 
-## Documentation status
+## Technical skills
 
-This portfolio is being developed from my academic coursework, certification training and personal labs. Section summaries describe previously reported experience; detailed case studies, original screenshots, commands and results will be added as supporting evidence is reviewed.
+Networking: TCP/IP, Wireshark, Nmap, NetFlow. Systems: Windows Server, Active Directory, Linux, VirtualBox. Security: Splunk, Graylog, Suricata, Zeek, Nessus, Greenbone, Autopsy, MITRE ATT&CK. Automation: Python, Bash, PowerShell, REST APIs and Shuffle.
 
-All security testing documented here is intended for authorized lab environments. Proprietary course materials, credentials and sensitive data are excluded.
+## Complete archive
 
-## Original coursework case studies
+[All 23 project write-ups and category links](PROJECT-INDEX.md)
 
-- [Firewall and NetFlow investigation](01-security-operations/firewall-netflow-analysis.md)
-- [Autopsy data leakage investigation](04-digital-forensics/autopsy-data-leakage.md)
-- [Threat intelligence API enrichment](01-security-operations/threat-intelligence-apis.md)
-- [Cyber deception and honeypots](01-security-operations/cyber-deception.md)
-- [MITRE ATT&CK coverage analysis](01-security-operations/mitre-attack-gap-analysis.md)
-
-## Additional coursework projects
-
-- [Network beacon detection with Suricata, Zeek and RITA](01-security-operations/network-beacon-detection.md)
-- [Sensitive data detection and DLP](01-security-operations/data-loss-prevention.md)
-- [Shuffle SOAR threat intelligence workflow](01-security-operations/shuffle-soar-enrichment.md)
-- [Ransomware tabletop exercise design](07-security-governance/ransomware-tabletop.md)
-- [Cyber fusion center service-level agreement](07-security-governance/soc-service-level-agreement.md)
-
-## Additional verified coursework
-
-- [Greenbone vulnerability assessment](03-penetration-testing/vulnerability-assessment.md)
-- [Credentialed Nessus scanning](05-systems-administration/credentialed-vulnerability-scanning.md)
-- [Network and SMB enumeration](03-penetration-testing/network-enumeration.md)
-- [Layered access control design](07-security-governance/access-control-design.md)
-- [Secure remote access design](02-networking/remote-access-design.md)
-- [Python numerical analysis and pricing](06-scripting/python-fundamentals.md)
-
-## Screenshot-supported coursework
-- [Active Directory administration](05-systems-administration/active-directory.md)
-- [Windows local security administration](05-systems-administration/windows-hardening.md)
-- [PowerShell system inventory](06-scripting/powershell-system-inventory.md)
-- [Linux command-line troubleshooting](05-systems-administration/linux-command-line.md)
+Projects distinguish academic exercises, independent labs, original evidence and unverified details. All testing is limited to authorized environments. Credentials and proprietary course materials are excluded. PenTest+ training is not a certification.
