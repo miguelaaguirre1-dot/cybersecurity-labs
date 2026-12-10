@@ -1,10 +1,10 @@
 # Boss of the SOC: Web intrusion investigation
 
 ## Context
-Bellevue University academic investigation, February 2026. This was a simulated security incident analyzed in Splunk, not a production incident.
+In February 2026, I investigated a simulated security incident in Splunk as part of my Bellevue University coursework.
 
 ## Objective
-Identify suspicious web activity, the affected system and evidence of attempted compromise.
+I wanted to identify suspicious web activity, determine which system was targeted and look for evidence of attempted compromise.
 
 ## Recovered findings
 | Artifact | Finding |
@@ -14,7 +14,7 @@ Identify suspicious web activity, the affected system and evidence of attempted 
 | Scanner identified | Acunetix |
 | Web application | Joomla |
 
-The investigation also examined brute-force activity. During follow-up analysis, Suricata telemetry was used to investigate a suspicious executable. Searches in Sysmon for the filename and hash returned no results, illustrating that an absent result in one telemetry source does not establish absence of activity.
+I also examined brute-force activity and used Suricata telemetry to investigate a suspicious executable. When I searched Sysmon for the filename and hash, I found no results. That illustrates why a missing result in one log source doesn't establish that the activity never occurred.
 
 ## Analytical takeaways
 - Correlate network and endpoint telemetry before drawing conclusions.
@@ -22,4 +22,4 @@ The investigation also examined brute-force activity. During follow-up analysis,
 - Validate file artifacts against the underlying events rather than relying on an initial hypothesis.
 
 ## Evidence status
-Reconstructed from contemporaneous lab discussion. Original screenshots, exact SPL queries, event timestamps and full incident timeline are not currently available. No claim of containment or remediation is made. Dataset indicators are historical exercise artifacts, not current threat intelligence.
+I reconstructed this write-up from my original lab discussion. Original screenshots, exact SPL queries, event timestamps and full incident timeline are not currently available. No claim of containment or remediation is made. Dataset indicators are historical exercise artifacts, not current threat intelligence.
