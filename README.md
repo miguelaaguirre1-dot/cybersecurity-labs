@@ -60,3 +60,9 @@ All security testing documented here is intended for authorized lab environments
 - [Layered access control design](07-security-governance/access-control-design.md)
 - [Secure remote access design](02-networking/remote-access-design.md)
 - [Python numerical analysis and pricing](06-scripting/python-fundamentals.md)
+
+## Screenshot-supported coursework
+- [Active Directory administration](05-systems-administration/active-directory.md)
+- [Windows local security administration](05-systems-administration/windows-hardening.md)
+- [PowerShell system inventory](06-scripting/powershell-system-inventory.md)
+- [Linux command-line troubleshooting](05-systems-administration/linux-command-line.md)
