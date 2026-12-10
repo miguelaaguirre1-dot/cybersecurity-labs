@@ -24,6 +24,12 @@ United States Marine Corps veteran and Bellevue University graduate with a B.S. 
 | [Scripting](06-scripting/) | PowerShell, Bash, SQL |
 | [Security governance](07-security-governance/) | NIST CSF, CVSS, Eramba eGRC |
 
+## Featured lab write-ups
+
+- [Boss of the SOC: Web intrusion investigation](01-security-operations/boss-of-the-soc.md) — recovered academic investigation findings.
+- [VirtualBox: Inter-VM connectivity troubleshooting](02-networking/virtualbox-connectivity.md) — failed connectivity tests followed by a successful zero-loss ping.
+- [Wireshark: ICMP traffic analysis](02-networking/wireshark-icmp-analysis.md) — academic exercise summary; original capture pending.
+
 ## Documentation status
 
 This portfolio is being developed from my academic coursework, certification training and personal labs. Section summaries describe previously reported experience; detailed case studies, original screenshots, commands and results will be added as supporting evidence is reviewed.
