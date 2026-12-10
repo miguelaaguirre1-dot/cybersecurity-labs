@@ -35,3 +35,11 @@ United States Marine Corps veteran and Bellevue University graduate with a B.S. 
 This portfolio is being developed from my academic coursework, certification training and personal labs. Section summaries describe previously reported experience; detailed case studies, original screenshots, commands and results will be added as supporting evidence is reviewed.
 
 All security testing documented here is intended for authorized lab environments. Proprietary course materials, credentials and sensitive data are excluded.
+
+## Original coursework case studies
+
+- [Firewall and NetFlow investigation](01-security-operations/firewall-netflow-analysis.md)
+- [Autopsy data leakage investigation](04-digital-forensics/autopsy-data-leakage.md)
+- [Threat intelligence API enrichment](01-security-operations/threat-intelligence-apis.md)
+- [Cyber deception and honeypots](01-security-operations/cyber-deception.md)
+- [MITRE ATT&CK coverage analysis](01-security-operations/mitre-attack-gap-analysis.md)
