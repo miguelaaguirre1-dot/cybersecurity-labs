@@ -43,3 +43,11 @@ All security testing documented here is intended for authorized lab environments
 - [Threat intelligence API enrichment](01-security-operations/threat-intelligence-apis.md)
 - [Cyber deception and honeypots](01-security-operations/cyber-deception.md)
 - [MITRE ATT&CK coverage analysis](01-security-operations/mitre-attack-gap-analysis.md)
+
+## Additional coursework projects
+
+- [Network beacon detection with Suricata, Zeek and RITA](01-security-operations/network-beacon-detection.md)
+- [Sensitive data detection and DLP](01-security-operations/data-loss-prevention.md)
+- [Shuffle SOAR threat intelligence workflow](01-security-operations/shuffle-soar-enrichment.md)
+- [Ransomware tabletop exercise design](07-security-governance/ransomware-tabletop.md)
+- [Cyber fusion center service-level agreement](07-security-governance/soc-service-level-agreement.md)
