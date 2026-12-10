@@ -13,3 +13,6 @@ This is a summary of previously reported coursework and training. Detailed lab r
 ## Additional verified coursework
 
 - [Python numerical analysis and pricing](python-fundamentals.md)
+
+## Screenshot-supported coursework
+- [PowerShell system inventory](powershell-system-inventory.md)
