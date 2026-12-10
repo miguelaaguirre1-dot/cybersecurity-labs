@@ -16,3 +16,9 @@ This is a summary of previously reported coursework and training. Detailed lab r
 - [Threat intelligence API enrichment](threat-intelligence-apis.md)
 - [Cyber deception and honeypots](cyber-deception.md)
 - [MITRE ATT&CK coverage analysis](mitre-attack-gap-analysis.md)
+
+## Additional coursework projects
+
+- [Network beacon detection with Suricata, Zeek and RITA](network-beacon-detection.md)
+- [Sensitive data detection and DLP](data-loss-prevention.md)
+- [Shuffle SOAR threat intelligence workflow](shuffle-soar-enrichment.md)
