@@ -2,10 +2,10 @@
 **Course:** CYBR 440 | **Environment:** authorized university lab
 
 ## Objective
-Correlate firewall decisions, network flow statistics and centralized logs to characterize network activity.
+I wanted to see how firewall decisions, flow statistics and centralized logs could help me understand network activity.
 
 ## Tools and approach
-Reviewed firewall event fields and rule logging settings, inspected Insight protocol statistics, compared application classifications in Zenarmor, and examined live flows and top talkers in ntopng. Checked Graylog forwarding configuration and searched for filterlog and NetFlowV9 records.
+I reviewed firewall event fields and rule logging settings, inspected Insight protocol statistics, compared application classifications in Zenarmor, and examined live flows and top talkers in ntopng. I checked Graylog forwarding configuration and searched for filterlog and NetFlowV9 records.
 
 ## Findings
 - A TCP connection was blocked by the default-deny/state-violation rule. This establishes the firewall decision, not malicious intent.
@@ -19,4 +19,4 @@ Reviewed firewall event fields and rule logging settings, inspected Insight prot
 Traffic concentration can help prioritize investigation but does not establish compromise. Flow duration, throughput and application classification provide context for triage. A missing log result warrants checking time ranges and ingestion before reaching conclusions.
 
 ## Evidence
-Based on original Week 3 completed lab written responses. Percentages are approximate observations from that lab, not independently remeasured. Internal addresses and screenshots omitted.
+I based this write-up on my original Week 3 lab responses. Percentages are approximate observations from that lab, not independently remeasured. Internal addresses and screenshots omitted.
