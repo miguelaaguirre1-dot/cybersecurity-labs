@@ -13,3 +13,8 @@ This is a summary of previously reported coursework and training. Detailed lab r
 ## Additional verified coursework
 
 - [Credentialed Nessus scanning](credentialed-vulnerability-scanning.md)
+
+## Screenshot-supported coursework
+- [Active Directory administration](active-directory.md)
+- [Windows local security administration](windows-hardening.md)
+- [Linux command-line troubleshooting](linux-command-line.md)
