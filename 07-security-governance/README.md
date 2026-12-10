@@ -14,3 +14,7 @@ This is a summary of previously reported coursework and training. Detailed lab r
 
 - [Ransomware tabletop exercise design](ransomware-tabletop.md)
 - [Cyber fusion center service-level agreement](soc-service-level-agreement.md)
+
+## Additional verified coursework
+
+- [Layered access control design](access-control-design.md)
