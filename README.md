@@ -31,8 +31,12 @@ I enjoy troubleshooting computers, networks and systems, and understanding how s
 
 Networking: TCP/IP, Wireshark, Nmap, NetFlow. Systems: Windows Server, Active Directory, Linux, VirtualBox. Security: Splunk, Graylog, Suricata, Zeek, Nessus, Greenbone, Autopsy, MITRE ATT&CK. Automation: Python, Bash, PowerShell, REST APIs and Shuffle.
 
+## Current independent project
+
+[Building a local AI environment](08-local-ai/) — Windows, ComfyUI, SDXL and GPU inference; first successful local image generation, with a personal assistant planned.
+
 ## Complete archive
 
-[All 23 project write-ups and category links](PROJECT-INDEX.md)
+[All 24 project write-ups and category links](PROJECT-INDEX.md)
 
 I've kept academic exercises separate from independent labs and noted where original evidence is unavailable. My security testing is limited to authorized environments, and I leave credentials and proprietary course materials out of this repository. I've also completed PenTest+ training, but do not hold that certification.
