@@ -33,7 +33,7 @@ Networking: TCP/IP, Wireshark, Nmap, NetFlow. Systems: Windows Server, Active Di
 
 ## Current independent project
 
-[Building a local AI environment](08-local-ai/) — Windows, Ollama and Qwen3 8B local language-model testing, plus ComfyUI/SDXL image generation. The document-search assistant is in progress.
+[Building a local AI environment](08-local-ai/) — Aivelle, a local Qwen3-based assistant configured with Ollama and Open WebUI; Python API diagnostics, plus ComfyUI/SDXL image generation. Knowledge retrieval and stability testing are in progress.
 
 ## Complete archive
 
