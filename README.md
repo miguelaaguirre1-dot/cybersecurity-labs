@@ -33,7 +33,7 @@ Networking: TCP/IP, Wireshark, Nmap, NetFlow. Systems: Windows Server, Active Di
 
 ## Current independent project
 
-[Building a local AI environment](08-local-ai/) — Windows, ComfyUI, SDXL and GPU inference; first successful local image generation, with a personal assistant planned.
+[Building a local AI environment](08-local-ai/) — Windows, Ollama and Qwen3 8B local language-model testing, plus ComfyUI/SDXL image generation. The document-search assistant is in progress.
 
 ## Complete archive
 
