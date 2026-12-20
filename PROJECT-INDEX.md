@@ -68,4 +68,4 @@ All security testing documented here is intended for authorized lab environments
 - [Linux command-line troubleshooting](05-systems-administration/linux-command-line.md)
 
 ## Current independent AI project
-- [Building a local AI environment](08-local-ai/) — local image generation with ComfyUI and SDXL; personal assistant planned.
+- [Building a local AI environment](08-local-ai/) — local image generation with ComfyUI and SDXL, successful Ollama/Qwen3 inference tests, and assistant integration in progress.
