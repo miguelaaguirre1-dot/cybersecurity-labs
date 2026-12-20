@@ -4,7 +4,7 @@
 
 I wanted to learn how to run AI models on my own computer rather than relying entirely on online services. I'm working toward a personal assistant that can help me review my university coursework, certification material and cybersecurity labs, alongside a separate local image-generation workflow.
 
-## Local language model and personal assistant
+## Local language model and personal assistant — Aivelle
 
 I ran Qwen3 8B through Ollama and tested its response performance. During the initial test, the long wait made it look as though the process had stalled. A follow-up run was much quicker to load, which helped me understand why startup time and generation speed need to be interpreted separately.
 
@@ -16,7 +16,24 @@ I ran Qwen3 8B through Ollama and tested its response performance. During the in
 
 These figures were recorded in my setup discussion. They are individual observations, not controlled benchmarks; the exact processing hardware and model storage location for these tests have not been verified.
 
-I also confirmed the Ollama API was reachable with `qwen3:8b`. I attempted to set up AnythingLLM as a front end, but installation errors involving Lemond and llama.cpp prevented me from completing that part. The model runtime worked independently of the assistant interface, so I can troubleshoot those layers separately rather than starting over.
+I also confirmed the Ollama API was reachable with `qwen3:8b`. I initially attempted to use AnythingLLM, but installation errors involving Lemond and llama.cpp prevented that setup from completing. Instead, I continued with Open WebUI connected to Ollama. The model runtime worked independently of the interface, which helped me isolate problems without reinstalling a working runtime.
+
+### Building and troubleshooting the assistant
+
+I created a custom Ollama model configuration called `aivelle-local:latest`, using Qwen3 8B as its base. I configured its identity through a persistent model-level system prompt, then set up its profile and avatar in Open WebUI (0.14.3). This is configuration of an existing model, not training or fine-tuning.
+
+| Component | Configuration |
+| --- | --- |
+| Model runtime | Ollama, local port 11434 |
+| Chat interface | Open WebUI, local port 8080 |
+| Model | `aivelle-local:latest` (Qwen3 8B base) |
+| Context window setting | 4,096 tokens |
+| Temperature | 0.7 |
+| Diagnostic proxy | Python, local port 11435 |
+
+When responses through the browser were unexpectedly slow but direct Ollama responses were fast, I investigated the requests sent to Ollama using a local Python logging proxy. The captured requests showed 32 injected tools and approximately 42,790 characters of tool-definition JSON alongside a configured 4,096-token context. Characters are not tokens, but the payload size provided a useful clue. After disabling Builtin Tools in the model profile, a short identity and personality test responded correctly, with approximately two seconds of reported thinking time. This was an individual observation, not an end-to-end latency benchmark.
+
+I also encountered application unresponsiveness during the session and stopped testing. The cause of that issue has not been established, and sustained performance has not been verified.
 
 My goal is to make the assistant portable using my ThinkPad P16s and Samsung T7 Shield external SSD, with the option of using it on my desktop. Portability, offline operation and document retrieval still need to be tested.
 
@@ -47,9 +64,10 @@ I've also been exploring pose guidance and image refinement, including SDPose, O
 
 ## Next steps
 
-- Resolve the AnythingLLM installation problem and connect it to the working Ollama runtime.
+- Resume from the working Aivelle/Open WebUI configuration, return the connection to the direct Ollama endpoint if still pointed at the diagnostic proxy, and verify stable performance.
+- Test persistent conversation memory, voice and knowledge retrieval individually; these are not verified features.
 - Verify model storage, offline operation and portability between computers.
 - Test document retrieval on a small, non-sensitive sample before adding coursework.
 - Save reproducible ComfyUI workflows and compare output changes with controlled settings.
 
-I have not trained a model from scratch, completed a document-retrieval assistant or verified a secure offline deployment. This write-up is based on my setup discussions and reported results; original workflow exports, screenshots and raw benchmark logs are not included.
+I have not trained a model from scratch, completed a document-retrieval assistant or verified a secure offline deployment. This write-up is based on my setup discussions, reported results and a recovered diagnostic request log. The original workflow exports, screenshots and raw benchmark logs are not included.
